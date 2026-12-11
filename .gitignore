@@ -1,0 +1,7 @@
+node_modules/
+cdp-artifacts/
+playwright-report/
+test-results/
+.env*
+ai-handoff/
+qa-reports/
